@@ -6,8 +6,6 @@ dist/
 build/
 
 # Environment Files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -34,7 +32,6 @@ pids
 .nuxt/
 
 # IDE / Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -81,3 +78,7 @@ docker-compose.override.yml
 # Misc
 *.pem
 *.key
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
